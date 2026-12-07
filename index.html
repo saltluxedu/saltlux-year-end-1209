@@ -187,7 +187,9 @@ p {
   color: var(--muted);
 }
 
-.heading > p:last-child { font-size: 14px; }
+.heading > p:last-child {
+  font-size: 14px;
+}
 
 .grid {
   display: grid;
@@ -234,7 +236,9 @@ p {
   letter-spacing: .6px;
 }
 
-.resource-card h3 { margin: 9px 0 8px; }
+.resource-card h3 {
+  margin: 9px 0 8px;
+}
 
 .resource-card p {
   font-size: 14px;
@@ -276,7 +280,9 @@ p {
   margin: 18px 0 0;
 }
 
-.resource-help a { color: var(--accent); }
+.resource-help a {
+  color: var(--accent);
+}
 
 /* 교육개요 */
 
@@ -294,7 +300,9 @@ p {
   border-bottom: 1px solid var(--line);
 }
 
-.overview > div:last-child { border: 0; }
+.overview > div:last-child {
+  border: 0;
+}
 
 dt {
   font-size: 13px;
@@ -327,7 +335,9 @@ dd {
   margin: 10px 0 16px;
 }
 
-.prep-card p { font-size: 14px; }
+.prep-card p {
+  font-size: 14px;
+}
 
 .account-note {
   background: var(--soft);
@@ -336,7 +346,9 @@ dd {
   margin-top: 24px;
 }
 
-.account-note strong { font-size: 14px; }
+.account-note strong {
+  font-size: 14px;
+}
 
 .account-note p {
   font-size: 13px;
@@ -364,9 +376,13 @@ summary {
   font-weight: 600;
 }
 
-summary::-webkit-details-marker { display: none; }
+summary::-webkit-details-marker {
+  display: none;
+}
 
-summary:hover { background: var(--soft); }
+summary:hover {
+  background: var(--soft);
+}
 
 summary b {
   text-align: center;
@@ -385,7 +401,9 @@ details[open] summary b {
   color: var(--accent);
 }
 
-.course-title { font-size: 17px; }
+.course-title {
+  font-size: 17px;
+}
 
 .course-time {
   font-size: 12px;
@@ -433,18 +451,29 @@ details[open] summary b {
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 24px;
+  background: #FFFFFF;
 }
 
 .facility h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   font-size: 17px;
-  margin: 0 0 12px;
+  margin: 0 0 16px;
+}
+
+.facility-icon {
+  display: inline-block;
+  font-size: 18px;
+  line-height: 1;
+  flex-shrink: 0;
 }
 
 .facility p {
   font-size: 13px;
   line-height: 1.85;
   margin: 0;
-  color: var(--muted);
+  color: var(--ink);
 }
 
 .facility code {
@@ -453,10 +482,35 @@ details[open] summary b {
   background: #EEF4E3;
   border-radius: 5px;
   padding: 3px 8px;
+  white-space: nowrap;
 }
 
 .facility:last-child {
   grid-column: 1 / -1;
+}
+
+/* Wi-Fi 안내 */
+
+.wifi-info {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  align-items: center;
+  gap: 5px 10px;
+  font-size: 13px;
+}
+
+.wifi-info code {
+  justify-self: start;
+}
+
+.wifi-alternative {
+  margin-top: 20px;
+}
+
+.wifi-alternative p {
+  margin-bottom: 8px;
+  font-size: 13px;
+  line-height: 1.8;
 }
 
 /* 오시는 길 */
@@ -474,7 +528,9 @@ details[open] summary b {
   padding: 36px;
 }
 
-.venue-main { background: #FFFFFF; }
+.venue-main {
+  background: #FFFFFF;
+}
 
 .floor-number {
   font-size: 60px;
@@ -506,12 +562,21 @@ details[open] summary b {
   border-color: var(--accent);
 }
 
-.venue-parking { background: #F6F8F2; }
+.venue-parking {
+  background: #F6F8F2;
+}
 
-.venue-parking h3 { font-size: 20px; }
-.venue-parking > p { font-size: 14px; }
+.venue-parking h3 {
+  font-size: 20px;
+}
 
-.parking-rates { margin: 24px 0 0; }
+.venue-parking > p {
+  font-size: 14px;
+}
+
+.parking-rates {
+  margin: 24px 0 0;
+}
 
 .parking-rates > div {
   display: flex;
@@ -546,8 +611,13 @@ details[open] summary b {
   margin-bottom: 40px;
 }
 
-.survey-panel .kicker { color: var(--accent); }
-.survey-panel h2 { margin-bottom: 8px; }
+.survey-panel .kicker {
+  color: var(--accent);
+}
+
+.survey-panel h2 {
+  margin-bottom: 8px;
+}
 
 .survey-panel p {
   font-size: 14px;
@@ -574,8 +644,13 @@ footer {
   color: #FFFFFF;
 }
 
-footer h2 { color: #FFFFFF; }
-footer .kicker { color: var(--lime); }
+footer h2 {
+  color: #FFFFFF;
+}
+
+footer .kicker {
+  color: var(--lime);
+}
 
 footer p {
   color: #DCE5D5;
@@ -595,7 +670,9 @@ footer p {
   color: #FFFFFF;
 }
 
-.contacts a:hover { color: var(--lime); }
+.contacts a:hover {
+  color: var(--lime);
+}
 
 .copyright {
   text-align: center;
@@ -610,22 +687,34 @@ footer p {
     width: calc(100% - 32px);
   }
 
-  .brand-logo { font-size: 26px; }
+  .brand-logo {
+    font-size: 26px;
+  }
 
-  .brandbar .header-label { font-size: 11px; }
+  .brandbar .header-label {
+    font-size: 11px;
+  }
 
-  .hero { padding: 42px 0 28px; }
+  .hero {
+    padding: 42px 0 28px;
+  }
 
   h1 {
     font-size: 27px;
     letter-spacing: -.8px;
   }
 
-  h2 { font-size: 25px; }
+  h2 {
+    font-size: 25px;
+  }
 
-  .hero-subtitle { font-size: 16px; }
+  .hero-subtitle {
+    font-size: 16px;
+  }
 
-  .pills span { font-size: 11px; }
+  .pills span {
+    font-size: 11px;
+  }
 
   nav {
     justify-content: flex-start;
@@ -633,7 +722,9 @@ footer p {
     margin-bottom: 35px;
   }
 
-  nav a { padding: 8px 14px; }
+  nav a {
+    padding: 8px 14px;
+  }
 
   .grid,
   .facility-grid,
@@ -641,7 +732,9 @@ footer p {
     grid-template-columns: 1fr;
   }
 
-  section { margin-bottom: 44px; }
+  section {
+    margin-bottom: 44px;
+  }
 
   .card,
   .facility,
@@ -649,20 +742,26 @@ footer p {
     padding: 24px;
   }
 
-  .resource-card { min-height: 0; }
+  .resource-card {
+    min-height: 0;
+  }
 
   .resource-status,
   .account-button {
     margin-top: 8px;
   }
 
-  .overview { padding: 5px 22px; }
+  .overview {
+    padding: 5px 22px;
+  }
 
   .overview > div {
     grid-template-columns: 85px 1fr;
   }
 
-  dd { font-size: 13px; }
+  dd {
+    font-size: 13px;
+  }
 
   summary {
     grid-template-columns: 26px minmax(0, 1fr) 18px;
@@ -670,7 +769,9 @@ footer p {
     padding: 18px;
   }
 
-  .course-title { font-size: 15px; }
+  .course-title {
+    font-size: 15px;
+  }
 
   .course-time {
     grid-column: 2;
@@ -683,19 +784,35 @@ footer p {
     grid-row: 1;
   }
 
-  .part-body { padding: 18px; }
+  .part-body {
+    padding: 18px;
+  }
 
-  .part-body ul { font-size: 13px; }
+  .part-body ul {
+    font-size: 13px;
+  }
 
-  .facility:last-child { grid-column: auto; }
+  .facility:last-child {
+    grid-column: auto;
+  }
+
+  .wifi-info {
+    grid-template-columns: 60px minmax(0, 1fr);
+    gap: 6px 8px;
+  }
 
   .venue-main,
   .venue-parking {
     padding: 26px;
   }
 
-  .venue-split h3 { font-size: 19px; }
-  .floor-number { font-size: 48px; }
+  .venue-split h3 {
+    font-size: 19px;
+  }
+
+  .floor-number {
+    font-size: 48px;
+  }
 
   .parking-rates dt,
   .parking-rates dd {
@@ -707,7 +824,9 @@ footer p {
     padding: 26px;
   }
 
-  .survey-link { margin-top: 18px; }
+  .survey-link {
+    margin-top: 18px;
+  }
 
   footer {
     align-items: flex-start;
@@ -718,14 +837,18 @@ footer p {
 }
 
 @media print {
-  nav { display: none; }
+  nav {
+    display: none;
+  }
 
   section {
     break-inside: avoid;
     margin-bottom: 26px;
   }
 
-  details::details-content { display: block; }
+  details::details-content {
+    display:block;
+  }
 }
 </style>
 </head>
@@ -846,6 +969,7 @@ footer p {
     </div>
 
     <div class="grid">
+
       <article class="card prep-card">
         <span class="prep-number">01</span>
         <h3>개인 노트북과 충전기</h3>
@@ -857,6 +981,7 @@ footer p {
         <h3>실습 준비 안내</h3>
         <p>세부 실습 환경은 교육 당일 강사의 안내에 따라 준비합니다.</p>
       </article>
+
     </div>
 
     <div class="account-note">
@@ -966,42 +1091,94 @@ footer p {
 
     <div class="facility-grid">
 
+      <!-- Wi-Fi -->
       <article class="facility">
-        <h3>Wi-Fi 연결</h3>
-        <p>
-          SSID <code>Saltlux_Guest</code><br>
-          비밀번호 <code>현장 안내</code>
-        </p>
+
+        <h3>
+          <span class="facility-icon" aria-hidden="true">📶</span>
+          Wi-Fi 연결
+        </h3>
+
+        <div class="wifi-info">
+          <span>SSID</span>
+          <code>Saltlux_Guest</code>
+
+          <span>비밀번호</span>
+          <code>guest123!@#</code>
+        </div>
+
+        <div class="wifi-alternative">
+          <p>Saltlux_Guest 연결이 원활하지 않으면 아래 Wi-Fi로 접속해 주세요.</p>
+
+          <div class="wifi-info">
+            <span>SSID</span>
+            <code>Saltlux</code>
+
+            <span>비밀번호</span>
+            <code>saltlux123!@</code>
+          </div>
+        </div>
+
       </article>
 
+      <!-- 정수기 및 쓰레기통 -->
       <article class="facility">
-        <h3>정수기 · 쓰레기통</h3>
+
+        <h3>
+          <span class="facility-icon" aria-hidden="true">🚰</span>
+          정수기 · 쓰레기통
+        </h3>
+
         <p>
           정수기는 교육장 기준 우측 냉장고 옆에 있습니다.<br>
           쓰레기통은 정수기 아래 또는 남자 화장실 방향을 이용해 주세요.
         </p>
+
       </article>
 
+      <!-- 화장실 -->
       <article class="facility">
-        <h3>화장실</h3>
+
+        <h3>
+          <span class="facility-icon" aria-hidden="true">🚻</span>
+          화장실
+        </h3>
+
         <p>
           교육장 기준 우측은 여자 화장실,
           좌측은 남자 화장실입니다.
         </p>
+
       </article>
 
+      <!-- 흡연 안내 -->
       <article class="facility">
-        <h3>흡연 안내</h3>
-        <p>건물 밖 지정된 외부 흡연구역을 이용해 주세요.</p>
+
+        <h3>
+          <span class="facility-icon" aria-hidden="true">🚭</span>
+          흡연 안내
+        </h3>
+
+        <p>
+          건물 밖 지정된 외부 흡연구역을 이용해 주세요.
+        </p>
+
       </article>
 
+      <!-- 사내카페 -->
       <article class="facility">
-        <h3>사내카페 해다미</h3>
+
+        <h3>
+          <span class="facility-icon" aria-hidden="true">☕</span>
+          사내카페 해다미
+        </h3>
+
         <p>
           해다미는 솔트룩스 임직원을 위한 사내 복지시설입니다.
           외부 방문객용 결제 시스템이 없어 교육 참가자의 이용이
           어려운 점 양해 부탁드립니다.
         </p>
+
       </article>
 
     </div>
